@@ -1,0 +1,78 @@
+
+# ==============================
+# Python
+# ==============================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# ==============================
+# Virtual environments
+# ==============================
+.venv/
+venv/
+env/
+ENV/
+
+# ==============================
+# Pytest
+# ==============================
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# ==============================
+# Test reports
+# ==============================
+reports/
+allure-results/
+allure-report/
+test-results/
+playwright-report/
+blob-report/
+
+# ==============================
+# Playwright artifacts
+# ==============================
+*.webm
+*.trace
+*.zip
+
+# ==============================
+# Logs
+# ==============================
+*.log
+
+# ==============================
+# Environment variables / secrets
+# ==============================
+.env
+.env.*
+!.env.example
+
+# ==============================
+# IDE / Editor
+# ==============================
+.idea/
+.vscode/
+
+# ==============================
+# macOS
+# ==============================
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ==============================
+# Python packaging
+# ==============================
+dist/
+build/
+*.egg-info/
+
+# ==============================
+# Temporary files
+# ==============================
+tmp/
+temp/
