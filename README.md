@@ -1,5 +1,3 @@
-### gh auth switch --user GorakhSawant
-
 # QA Automation Platform
 
 A scalable test automation platform built with **Python, Playwright and Pytest** to demonstrate modern Quality Engineering practices across UI, API, integration, CI/CD, infrastructure and reliability testing.
